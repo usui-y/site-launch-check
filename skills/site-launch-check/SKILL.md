@@ -1,6 +1,6 @@
 ---
 name: site-launch-check
-description: Use before a small-business website goes online, or when the owner asks "is my site ready?", "can we publish?", "go live", "launch the site" or "put it online". Runs a pre-launch check of the built site (leftover placeholders, demo contact details, invented reviews or numbers, page titles and descriptions, link previews, phone layout, broken links, contact form, privacy and accessibility basics, legal-page wording), fixes what it safely can, reports the rest in plain English, and then guides the owner through going live one step at a time with a draft first. Works with any static site (Astro, plain HTML, Next.js export, Eleventy, Hugo) and any host (Netlify, Vercel, Cloudflare Pages, GitHub Pages).
+description: Use before a small-business website goes online, or when the owner asks "is my site ready?", "can we publish?", "go live", "launch the site" or "put it online". Runs a pre-launch check of the built site (leftover placeholders, demo contact details, invented reviews or numbers, page titles and descriptions, link previews, phone layout, broken links, contact form, privacy and accessibility basics, legal-page wording), fixes what it safely can, reports the rest in plain English, and then guides the owner through going live one step at a time, preview first. Works with any static site (Astro, plain HTML, Next.js export, Eleventy, Hugo) and any host (Netlify, Vercel, Cloudflare Pages, GitHub Pages).
 ---
 
 # site-launch-check
